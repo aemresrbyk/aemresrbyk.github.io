@@ -10,12 +10,12 @@
 
 | | Game | | Status |
 |---|---|---|---|
+| <img src="assets/gloamwick.png" width="40"> | **[Gloamkeep: Lantern Survivors](https://kitefoldgames.com/gloamwick/)** | Pixel lamplighter night RPG | Available · [App Store](https://apps.apple.com/app/id6842051144) |
 | <img src="assets/sudoku.png" width="40"> | **[Sudoku: Ink & Paper](https://kitefoldgames.com/sudoku/)** | Classic logic puzzles in ink | Available · [App Store](https://apps.apple.com/app/id6819167276) |
 | <img src="assets/grainfit.png" width="40"> | **[Grainfit: Wood Block Puzzle](https://kitefoldgames.com/grainfit/)** | Relaxing brain teaser offline | Available · [App Store](https://apps.apple.com/app/id6820693702) |
 | <img src="assets/sunnap.png" width="40"> | **[Sunnap: Cozy Cat Light Puzzle](https://kitefoldgames.com/sunnap/)** | Relaxing logic brain teaser | Available · [App Store](https://apps.apple.com/app/id6826414325) |
 | <img src="assets/inkfold.png" width="40"> | **[Inkfold: Paper Ink Puzzle](https://kitefoldgames.com/inkfold/)** | Symmetry art & brain teaser | Available · [App Store](https://apps.apple.com/app/id6826414614) |
 | <img src="assets/lumenfling.png" width="40"> | **[Lumenfling: Lantern Bounce](https://kitefoldgames.com/lumenfling/)** | Fling, bounce, light the town | Available · [App Store](https://apps.apple.com/app/id6841537707) |
-| <img src="assets/gloamwick.png" width="40"> | **[Gloamkeep: Lantern Survivors](https://kitefoldgames.com/gloamwick/)** | Pixel lamplighter night RPG | Available · [App Store](https://apps.apple.com/app/id6842051144) |
 
 Stores: App Store (iPhone, iPad and Mac); coming soon to Google Play, Galaxy Store, Huawei AppGallery and Xiaomi GetApps. New games are added on their release day.
 
