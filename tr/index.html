@@ -7,7 +7,8 @@ want=want||'en';localStorage.setItem(K,want);if(want!==cur)location.replace((P[w
 <link rel="preload" href="/fonts/grandstander-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/fonts/fonts.css"><meta property="og:site_name" content="Kitefold Games"><meta property="og:type" content="website"><meta property="og:image" content="https://kitefoldgames.com/assets/readme-banner.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kitefoldgames.com/#org", "name": "Kitefold Games", "alternateName": ["Kitefold", "KitefoldGames"], "url": "https://kitefoldgames.com/", "logo": "https://kitefoldgames.com/assets/apple-touch-icon.png", "email": "hello@kitefoldgames.com", "sameAs": ["https://github.com/aemresrbyk/aemresrbyk.github.io", "https://apps.apple.com/app/id6820693702", "https://apps.apple.com/app/id6819167276", "https://apps.apple.com/app/id6826414325", "https://apps.apple.com/app/id6826414614", "https://apps.apple.com/app/id6841537707", "https://apps.apple.com/app/id6842051144"]}, {"@type": "WebSite", "@id": "https://kitefoldgames.com/#website", "name": "Kitefold Games", "alternateName": "Kitefold", "url": "https://kitefoldgames.com/", "publisher": {"@id": "https://kitefoldgames.com/#org"}}]}</script><style>
 :root{--wall:#D9E9ED;--wall2:#C6DCE2;--ink:#24363E;--ink2:#4F6670;--mustard:#E8B03A;--mustard2:#F3C962;--ginger:#EC9450;--wood:#B27A4E;--wood2:#8A5A36;--leaf:#5E9E6E;--rose:#F0B0A8;--paper:#FFFDF7;
 --f-disp:"Grandstander","Trebuchet MS",system-ui,sans-serif;--f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;--line:3px solid var(--ink)}
-:root:lang(ru),:root:lang(ar),:root:lang(zh-Hans),:root:lang(ja),:root:lang(ko){--f-disp:"Hiragino Maru Gothic ProN","Arial Rounded MT Bold",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root:lang(ru){--f-disp:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root:lang(ar),:root:lang(zh-Hans),:root:lang(ja),:root:lang(ko){--f-disp:"Hiragino Maru Gothic ProN","Arial Rounded MT Bold",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--wall);color:var(--ink);font:17px/1.6 var(--f-body)}
 a{color:var(--ink)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
@@ -57,7 +58,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}footer a{color:var(--ink2)}
 .hero h1{font-family:var(--f-disp);font-weight:700;font-size:clamp(36px,4.8vw,58px);line-height:1.08;margin:0;text-wrap:balance}
 :lang(zh-Hans) .hero h1,:lang(ja) .hero h1,:lang(ko) .hero h1{font-size:clamp(32px,5vw,56px);line-height:1.25}
 .hero p{font-size:clamp(17px,2vw,20px);max-width:32ch;margin:16px 0 0;color:var(--ink2)}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:8px;padding-top:0}.hero .room{max-width:520px;margin-inline:auto}}
+@media (max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:0}.hero .room{max-width:520px;margin-inline:auto}}
 .games h2{font-family:var(--f-disp);font-weight:700;font-size:clamp(28px,4vw,36px);margin:30px 0 8px}
 .game{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:end;padding:26px 6px 0;margin-bottom:58px}
 .game::after{content:"";position:absolute;inset-inline:-14px;bottom:-20px;height:20px;background:var(--wood);border:var(--line);border-radius:6px;box-shadow:0 7px 0 rgba(36,54,62,.12)}
